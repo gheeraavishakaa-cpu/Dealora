@@ -127,47 +127,87 @@
     </section>
 
     <section id="deals">
+        <!-- DEALS_START -->
         <h2>Low price picks</h2>
-        <p class="sub">Sale items from brands you follow. Prices as seen on limelight.pk on 23 Nov 2026 and they can
-            change, so check the brand site before buying.</p>
-        <div class="pgrid">
-            <article class="pcard">
-                <div class="ph"><img src="images/limelight-1.jpg" alt="Khaddar Shirt (Pret) from Limelight"
-                        loading="lazy"><span class="off">38% OFF</span></div>
-                <div class="pb"><small>Limelight</small>
-                    <h3>Khaddar Shirt (Pret)</h3>
-                    <p class="pr"><s>Rs. 2,399</s><b>Rs. 1,499</b></p><a class="pbtn" href="https://www.limelight.pk"
+        <p class="sub" id="deals-sub">AI-researched &amp; live-verified sale items from Pakistani brands. Last verified 15 Dec 2026, 18:57 UTC — check the brand site before buying.</p>
+        <div class="dfilters" id="deal-filters" role="tablist" aria-label="Filter verified deals">
+            <button class="dfilter active" data-deal-filter="all" role="tab" aria-selected="true">All Verified Deals</button>
+        </div>
+        <div class="pgrid" id="deals-grid">
+            <article class="pcard" data-category="Winter" data-brand="Limelight">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/2635/3244/files/U5336SU-3PC-034-3PieceSlubKhaddarSuit-Embroidered_Unstitched_1_b04f1df3-ab08-43b6-9a5c-54be8abea685.jpg?v=1794030700" alt="3 Piece Slub Khaddar Embroidered Suit from Limelight"
+                        loading="lazy"><span class="off">50% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>Limelight · Winter</small>
+                    <h3>3 Piece Slub Khaddar Embroidered Suit</h3>
+                    <p class="pr"><s>Rs. 9,499</s><b>Rs. 4,750</b></p><a class="pbtn" href="https://www.limelight.pk/products/u5336su-3pc-034"
                         target="_blank" rel="noopener noreferrer">View on Limelight</a>
                 </div>
             </article>
-            <article class="pcard">
-                <div class="ph"><img src="images/limelight-2.jpg" alt="Linen Shirt-Printed (Pret) from Limelight"
-                        loading="lazy"><span class="off">47% OFF</span></div>
-                <div class="pb"><small>Limelight</small>
-                    <h3>Linen Shirt-Printed (Pret)</h3>
-                    <p class="pr"><s>Rs. 3,199</s><b>Rs. 1,699</b></p><a class="pbtn" href="https://www.limelight.pk"
-                        target="_blank" rel="noopener noreferrer">View on Limelight</a>
+            <article class="pcard" data-category="Winter" data-brand="Beechtree">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004073_1.jpg?v=1793713577" alt="3 Piece Embroidered Khaddar Suit - Midnight Folklore from Beechtree"
+                        loading="lazy"><span class="off">40% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>Beechtree · Winter</small>
+                    <h3>3 Piece Embroidered Khaddar Suit - Midnight Folklore</h3>
+                    <p class="pr"><s>Rs. 6,490</s><b>Rs. 3,894</b></p><a class="pbtn" href="https://beechtree.pk/products/bt22601un004073-multi"
+                        target="_blank" rel="noopener noreferrer">View on Beechtree</a>
                 </div>
             </article>
-            <article class="pcard">
-                <div class="ph"><img src="images/limelight-3.jpg" alt="Khaddar Shirt (Pret) from Limelight"
-                        loading="lazy"><span class="off">30% OFF</span></div>
-                <div class="pb"><small>Limelight</small>
-                    <h3>Khaddar Shirt (Pret)</h3>
-                    <p class="pr"><s>Rs. 2,499</s><b>Rs. 1,749</b></p><a class="pbtn" href="https://www.limelight.pk"
-                        target="_blank" rel="noopener noreferrer">View on Limelight</a>
+            <article class="pcard" data-category="Footwear" data-brand="Servis">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0055/5525/7462/files/M-AC-0100442BLACK.jpg?v=1792584228" alt="Men Black Sneakers from Servis"
+                        loading="lazy"><span class="off">25% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>Servis · Footwear</small>
+                    <h3>Men Black Sneakers</h3>
+                    <p class="pr"><s>Rs. 6,499</s><b>Rs. 4,874</b></p><a class="pbtn" href="https://servis.pk/products/m-ac-0100442-black"
+                        target="_blank" rel="noopener noreferrer">View on Servis</a>
                 </div>
             </article>
-            <article class="pcard">
-                <div class="ph"><img src="images/limelight-4.jpg" alt="Khaddar Shirt (Pret) from Limelight"
-                        loading="lazy"><span class="off">40% OFF</span></div>
-                <div class="pb"><small>Limelight</small>
-                    <h3>Khaddar Shirt (Pret)</h3>
-                    <p class="pr"><s>Rs. 2,999</s><b>Rs. 1,799</b></p><a class="pbtn" href="https://www.limelight.pk"
-                        target="_blank" rel="noopener noreferrer">View on Limelight</a>
+            <article class="pcard" data-category="Kids" data-brand="edenrobe">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0841/3796/7889/files/EBTH5-022-_12_.jpgthumbnail.jpg?v=1791465278" alt="Boys Keep Moving Hoodie from edenrobe"
+                        loading="lazy"><span class="off">50% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>edenrobe · Kids</small>
+                    <h3>Boys Keep Moving Hoodie</h3>
+                    <p class="pr"><s>Rs. 5,990</s><b>Rs. 3,000</b></p><a class="pbtn" href="https://edenrobe.com/products/boys-multi-hoodie-ebth5-022"
+                        target="_blank" rel="noopener noreferrer">View on edenrobe</a>
+                </div>
+            </article>
+            <article class="pcard" data-category="Women" data-brand="Generation">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0650/8249/1105/files/S26T6180_RubyRed_3.jpg?v=1785242892" alt="Artisan Woven Saree from Generation"
+                        loading="lazy"><span class="off">50% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>Generation · Women</small>
+                    <h3>Artisan Woven Saree</h3>
+                    <p class="pr"><s>Rs. 21,500</s><b>Rs. 10,750</b></p><a class="pbtn" href="https://www.generation.com.pk/products/s26t6180"
+                        target="_blank" rel="noopener noreferrer">View on Generation</a>
+                </div>
+            </article>
+            <article class="pcard" data-category="Footwear" data-brand="Bata">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-6680-_2.webp?v=1795435059" alt="Power Women Footwear from Bata"
+                        loading="lazy"><span class="off">30% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>Bata · Footwear</small>
+                    <h3>Power Women Footwear</h3>
+                    <p class="pr"><s>Rs. 3,999</s><b>Rs. 2,799</b></p><a class="pbtn" href="https://www.bata.com.pk/products/551-6680"
+                        target="_blank" rel="noopener noreferrer">View on Bata</a>
+                </div>
+            </article>
+            <article class="pcard" data-category="Winter" data-brand="Bonanza Satrangi">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0872/1278/5848/files/WU3PPBS26B2M61_3__1.jpg?v=1784880205" alt="Meadow 3 Piece Printed Suit from Bonanza Satrangi"
+                        loading="lazy"><span class="off">30% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>Bonanza Satrangi · Winter</small>
+                    <h3>Meadow 3 Piece Printed Suit</h3>
+                    <p class="pr"><s>Rs. 4,690</s><b>Rs. 3,283</b></p><a class="pbtn" href="https://bonanzasatrangi.com/products/wu3ppbs26b2m61"
+                        target="_blank" rel="noopener noreferrer">View on Bonanza Satrangi</a>
+                </div>
+            </article>
+            <article class="pcard" data-category="Winter" data-brand="edenrobe">
+                <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0841/3796/7889/files/EMTJ6-008_2_6f2e4abd-bbdf-42e5-a93d-95529ae5c6ae.jpg?v=1796214162" alt="Suede Zip-up Jacket from edenrobe"
+                        loading="lazy"><span class="off">33% OFF</span><span class="vbadge" title="Verified against official brand store">✓ Verified</span></div>
+                <div class="pb"><small>edenrobe · Winter</small>
+                    <h3>Suede Zip-up Jacket</h3>
+                    <p class="pr"><s>Rs. 18,000</s><b>Rs. 12,000</b></p><a class="pbtn" href="https://edenrobe.com/products/suede-jacket-emtj6-008"
+                        target="_blank" rel="noopener noreferrer">View on edenrobe</a>
                 </div>
             </article>
         </div>
+        <!-- DEALS_END -->
     </section>
 
     <section id="brands" class="brand-showcase">

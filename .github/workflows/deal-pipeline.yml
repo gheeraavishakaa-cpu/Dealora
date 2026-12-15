@@ -1,0 +1,106 @@
+name: Dealora AI Deal Pipeline
+
+on:
+  schedule:
+    # Run automatically every 6 hours to research, verify, and publish new deals
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force_deploy:
+        description: "Deploy website even if no new deals changed"
+        required: false
+        default: "false"
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "dealora-pipeline"
+  cancel-in-progress: false
+
+jobs:
+  research-and-verify:
+    name: Research & Verify Deals
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.pipeline.outputs.changed }}
+      verified_count: ${{ steps.pipeline.outputs.verified_count }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run pipeline unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Research and verify Pakistani brand deals
+        id: pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/deal_pipeline.py
+
+      - name: Upload verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-report
+          path: data/verification-report.json
+          if-no-files-found: ignore
+
+      - name: Publish verified deals to main
+        if: steps.pipeline.outputs.changed == 'true'
+        run: |
+          git config user.name "dealora-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/deals.json data/verification-report.json index.html
+          if git diff --cached --quiet; then
+            echo "No staged changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(deals): publish ${{ steps.pipeline.outputs.verified_count }} AI-verified deals [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  deploy:
+    name: Deploy Dealora to GitHub Pages
+    needs: research-and-verify
+    if: needs.research-and-verify.outputs.changed == 'true' || github.event.inputs.force_deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Package static site
+        run: |
+          mkdir -p _site
+          cp index.html style.css script.js _site/
+          cp -r images _site/
+          if [ -d data ]; then cp -r data _site/; fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
