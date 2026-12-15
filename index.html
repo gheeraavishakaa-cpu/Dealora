@@ -434,7 +434,46 @@
             </form>
         </div>
     </div>
-    <footer>© 2026 Dealora. Made with care for smart shoppers.</footer>
+    <footer>© 2026 Dealora. Made with care for smart shoppers. · <a href="https://github.com/gheeraavishakaa-cpu/Dealora/issues" target="_blank" rel="noopener noreferrer">Contact &amp; Support</a></footer>
+
+    <!-- Floating 3D Dealora AI Chatbot -->
+    <div class="chat-wrap" id="chat-wrap">
+        <section class="chat-panel" id="chat-panel" aria-label="Dealora AI Assistant" hidden>
+            <header class="chat-head">
+                <div class="chat-brand">
+                    <span class="chat-orb" aria-hidden="true">✨</span>
+                    <div>
+                        <strong>Dealora AI</strong>
+                        <small>Discover More. Save More.</small>
+                    </div>
+                </div>
+                <button type="button" class="chat-close" id="chat-close" aria-label="Close chat">×</button>
+            </header>
+
+            <div class="chat-body" id="chat-messages" role="log" aria-live="polite">
+                <div class="cmsg bot">
+                    <p>Assalam-o-Alaikum! 👋 I’m <strong>Dealora AI</strong>. Ask me about Pakistani brand sales, verified deals, price alerts, or coupons in English, Urdu, or Roman Urdu.</p>
+                </div>
+            </div>
+
+            <div class="chat-chips" id="chat-chips" aria-label="Suggested questions">
+                <button type="button" class="cchip" data-q="What verified deals are live right now?">🔥 Live deals</button>
+                <button type="button" class="cchip" data-q="Khaadi aur Limelight ke deals ke baare mein batayein">✨ Roman Urdu</button>
+                <button type="button" class="cchip" data-q="How do price drop and restock alerts work?">🔔 Alerts</button>
+            </div>
+
+            <form class="chat-form" id="chat-form" autocomplete="off">
+                <input type="text" id="chat-input" placeholder="Ask about Dealora deals..." maxlength="1000" aria-label="Ask Dealora AI">
+                <button type="submit" class="chat-send" id="chat-send" aria-label="Send message">➤</button>
+            </form>
+        </section>
+
+        <button type="button" class="chat-fab" id="chat-fab" aria-expanded="false" aria-controls="chat-panel" aria-label="Open Dealora AI chat">
+            <span class="fab-3d" aria-hidden="true">🛍️</span>
+            <span class="fab-label">Ask Dealora AI</span>
+            <span class="fab-pulse" aria-hidden="true"></span>
+        </button>
+    </div>
 
     <script src="script.js"></script>
 </body>

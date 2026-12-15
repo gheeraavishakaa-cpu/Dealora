@@ -1,0 +1,9 @@
+name = "dealora-gemini-proxy"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Update CONTACT_INFO with your email or WhatsApp before deploying if desired
+CONTACT_INFO = "GitHub Support: https://github.com/gheeraavishakaa-cpu/Dealora/issues"
+# Restrict to your GitHub Pages origin (and localhost for local preview)
+ALLOWED_ORIGINS = "https://gheeraavishakaa-cpu.github.io,http://localhost:8000,http://127.0.0.1:8000"

@@ -35,6 +35,32 @@ function formatRs(n){
     return "Rs. "+Number(n||0).toLocaleString("en-PK");
 }
 
+var liveDealsContext={updatedLabel:"",deals:[]};
+function collectFallbackDealsFromDom(){
+    var items=[];
+    document.querySelectorAll("#deals-grid .pcard").forEach(function(card){
+        var brand=(card.dataset.brand||"").trim();
+        var cat=(card.dataset.category||"").trim();
+        var titleEl=card.querySelector("h3");
+        var linkEl=card.querySelector("a.pbtn");
+        var origEl=card.querySelector(".pr s");
+        var saleEl=card.querySelector(".pr b");
+        var offEl=card.querySelector(".off");
+        var parseNum=function(el){return el?Number(el.textContent.replace(/[^\d]/g,""))||0:0};
+        items.push({
+            brand:brand,
+            category:cat,
+            title:titleEl?titleEl.textContent.trim():"",
+            original_price:parseNum(origEl),
+            sale_price:parseNum(saleEl),
+            discount_percent:parseNum(offEl),
+            url:linkEl?linkEl.href:""
+        });
+    });
+    return items;
+}
+liveDealsContext.deals=collectFallbackDealsFromDom();
+
 function initDealFilters(preferredCat){
     var filterBar=document.getElementById("deal-filters");
     var grid=document.getElementById("deals-grid");
@@ -85,6 +111,8 @@ function loadLiveDeals(){
                 initDealFilters();
                 return;
             }
+            liveDealsContext.updatedLabel=payload.updated_label||"";
+            liveDealsContext.deals=payload.deals;
             var grid=document.getElementById("deals-grid");
             var sub=document.getElementById("deals-sub");
             if(sub&&payload.updated_label){
@@ -160,4 +188,120 @@ fBtns.forEach(function(b){
         });
     });
 });
+
+// Dealora AI Chatbot Widget (calls Cloudflare Worker proxy ONLY — never holds any API key)
+(function initDealoraChat(){
+    // Replace YOUR_SUBDOMAIN with your deployed Cloudflare Worker URL
+    var CHAT_PROXY_URL=window.DEALORA_CHAT_PROXY_URL||"https://dealora-gemini-proxy.YOUR_SUBDOMAIN.workers.dev";
+    var fab=$("chat-fab"),panel=$("chat-panel"),closeBtn=$("chat-close"),
+        msgBox=$("chat-messages"),form=$("chat-form"),input=$("chat-input"),
+        sendBtn=$("chat-send"),chips=$("chat-chips");
+    if(!fab||!panel||!msgBox||!form||!input)return;
+
+    var chatHistory=[];
+    var isSending=false;
+
+    // 3D tilt on floating button
+    fab.addEventListener("mousemove",function(e){
+        var r=fab.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+        fab.style.transform="perspective(700px) rotateY("+x*22+"deg) rotateX("+-y*18+"deg) translateY(-3px) scale(1.04)";
+    });
+    fab.addEventListener("mouseleave",function(){fab.style.transform=""});
+
+    function toggleChat(open){
+        var show=typeof open==="boolean"?open:panel.hidden;
+        panel.hidden=!show;
+        fab.setAttribute("aria-expanded",show?"true":"false");
+        if(show)setTimeout(function(){input.focus()},60);
+    }
+    fab.addEventListener("click",function(){toggleChat()});
+    closeBtn.addEventListener("click",function(){toggleChat(false)});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!panel.hidden)toggleChat(false)});
+
+    function formatReplyHtml(text){
+        var safe=escHtml(text).replace(/\n/g,"<br>");
+        return safe.replace(/(https:\/\/[^\s<]+)/g,function(url){
+            return '<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+url+'</a>';
+        });
+    }
+
+    function appendMessage(role,text){
+        var div=document.createElement("div");
+        div.className="cmsg "+(role==="user"?"user":"bot");
+        div.innerHTML="<p>"+(role==="user"?escHtml(text):formatReplyHtml(text))+"</p>";
+        msgBox.appendChild(div);
+        msgBox.scrollTop=msgBox.scrollHeight;
+        return div;
+    }
+
+    function showTyping(){
+        var el=document.createElement("div");
+        el.className="cmsg bot typing";
+        el.innerHTML="<span></span><span></span><span></span>";
+        msgBox.appendChild(el);
+        msgBox.scrollTop=msgBox.scrollHeight;
+        return el;
+    }
+
+    function sendMessage(rawText){
+        var text=(rawText||"").trim();
+        if(!text||isSending)return;
+
+        appendMessage("user",text);
+        input.value="";
+
+        if(CHAT_PROXY_URL.indexOf("YOUR_SUBDOMAIN")!==-1){
+            appendMessage("bot","Dealora AI proxy is not connected yet. Deploy cloudflare-worker/ and set CHAT_PROXY_URL in script.js to enable live Gemini 3 replies. Need help? Reach us at https://github.com/gheeraavishakaa-cpu/Dealora/issues");
+            return;
+        }
+
+        isSending=true;
+        sendBtn.disabled=true;
+        var typingEl=showTyping();
+
+        fetch(CHAT_PROXY_URL,{
+            method:"POST",
+            headers:{"Content-Type":"application/json"},
+            body:JSON.stringify({
+                message:text,
+                history:chatHistory.slice(-8),
+                pageContext:liveDealsContext
+            })
+        })
+        .then(function(res){
+            return res.json().then(function(data){return {ok:res.ok,data:data}});
+        })
+        .then(function(result){
+            typingEl.remove();
+            if(result.ok&&result.data&&result.data.reply){
+                var reply=result.data.reply;
+                chatHistory.push({role:"user",text:text});
+                chatHistory.push({role:"model",text:reply});
+                appendMessage("bot",reply);
+            }else{
+                appendMessage("bot",(result.data&&result.data.error)||"Sorry, Dealora AI could not reply right now. Please try again.");
+            }
+        })
+        .catch(function(){
+            typingEl.remove();
+            appendMessage("bot","Could not reach the Dealora AI proxy right now. Please try again or visit https://github.com/gheeraavishakaa-cpu/Dealora/issues");
+        })
+        .finally(function(){
+            isSending=false;
+            sendBtn.disabled=false;
+        });
+    }
+
+    form.addEventListener("submit",function(e){
+        e.preventDefault();
+        sendMessage(input.value);
+    });
+    if(chips){
+        chips.querySelectorAll(".cchip").forEach(function(btn){
+            btn.addEventListener("click",function(){
+                sendMessage(btn.dataset.q||btn.textContent);
+            });
+        });
+    }
+})();
 })();
