@@ -1,20 +1,25 @@
 {
-  "run_at": "2026-12-15T18:57:50+00:00",
+  "run_at": "2026-12-16T11:06:40+00:00",
   "researched_candidates": 54,
-  "curated_candidates": 9,
-  "verified_count": 8,
-  "rejected_count": 1,
+  "curated_candidates": 12,
+  "verified_count": 12,
+  "rejected_count": 0,
   "new_offers_detected": true,
   "news_signals": [
+    {
+      "title": "Women's Clothing Brands in Pakistan: Top Labels and Trends - Global Sources",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUwxdW1ieVdmS01tdzc3UHZOQVk4RjczTW50ZWx5cjdvdGVVbEw3dnVHazRIaWIwMEdtcVpqdDZlNkxRN2dxU25TMml0bEUwbjI4RVF2cE5sblRpaFVZU2VfX0hNVjV1NU92d0tlZ1hZTjVmSGhiUkNnNy1LYzg5V2NCTUkxX0FnRndZMllDVEZ6d0lFLXhVUkZzWFNtQQ?oc=5",
+      "pubDate": "Mon, 03 Nov 2025 08:00:00 GMT"
+    },
     {
       "title": "Cover Story – The Prêt Effect - Aurora Magazine",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBbHJ1QXl3aTVVcVhvWGEtdXFsN2xhREFEY2ZVTFFPRVJiX2M1STE1ZUhwUXp6TEtKNzZ2RGd1Nk44eG5XVGpsdHZUT0drR0hTSXNmbWNWc0stLVRBWXR0MTVMTWZKS3ZwclZqU2h1Sm1ndw?oc=5",
       "pubDate": "Wed, 28 Oct 2015 07:00:00 GMT"
     },
     {
-      "title": "Women's Clothing Brands in Pakistan: Top Labels and Trends - Global Sources",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUwxdW1ieVdmS01tdzc3UHZOQVk4RjczTW50ZWx5cjdvdGVVbEw3dnVHazRIaWIwMEdtcVpqdDZlNkxRN2dxU25TMml0bEUwbjI4RVF2cE5sblRpaFVZU2VfX0hNVjV1NU92d0tlZ1hZTjVmSGhiUkNnNy1LYzg5V2NCTUkxX0FnRndZMllDVEZ6d0lFLXhVUkZzWFNtQQ?oc=5",
-      "pubDate": "Mon, 03 Nov 2025 08:00:00 GMT"
+      "title": "10 Top Pakistani Designers famous for Lawn Collections - DESIblitz",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzNsRmNVQXdNSkplUWFCTTg2WW5heTE0dnF5QUgwVTNwQ3JYTXBXem9JTFNNMXZ4RldUSEwwcnlETF9uOElCZEFDbzBlTDA0MmVtaWlzYVdDc0hadkZ6NFlEWEpoUkU4QUEySHVJWG1YbG55aHJuQXZoM01iaDBYYy1yUHpSWmZvRFlYNkQ0aTRKZw?oc=5",
+      "pubDate": "Wed, 15 Jan 2020 08:00:00 GMT"
     },
     {
       "title": "Limelight Celebrates Independence Day with Spectacular Sale - ProPakistani",
@@ -25,11 +30,6 @@
       "title": "Top 10 Outlets To Buy Branded Clothes In Pakistan In 2021 - Dispatch News Desk - DND",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm85Ql9oSlJXUThDb3pzb0hZdmdObnJzdkJQY0h3SW5ici1kczlHSl9DekhvcmlWSmw2X1hxTXFsNjdScWRPN1VKNVR3dHJkaHZpcTBzaS1zY3NzaWZYUzJSTjJoVTdCaXRIRmM2OVhpYWhaQnRvZEVXN214QTEwN3JGQTREQXhfRnlFTA?oc=5",
       "pubDate": "Wed, 28 Jul 2021 07:00:00 GMT"
-    },
-    {
-      "title": "10 Top Pakistani Designers famous for Lawn Collections - DESIblitz",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzNsRmNVQXdNSkplUWFCTTg2WW5heTE0dnF5QUgwVTNwQ3JYTXBXem9JTFNNMXZ4RldUSEwwcnlETF9uOElCZEFDbzBlTDA0MmVtaWlzYVdDc0hadkZ6NFlEWEpoUkU4QUEySHVJWG1YbG55aHJuQXZoM01iaDBYYy1yUHpSWmZvRFlYNkQ0aTRKZw?oc=5",
-      "pubDate": "Wed, 15 Jan 2020 08:00:00 GMT"
     },
     {
       "title": "Fall/Winter Collection By Sapphire- Pictures, Prices and More - ProPakistani",
@@ -57,13 +57,5 @@
       "pubDate": "Fri, 11 Dec 2026 14:29:58 GMT"
     }
   ],
-  "rejected": [
-    {
-      "id": "stylo-red-plain-tights-for-women-pt500013",
-      "brand": "Stylo",
-      "title": "Red Plain Tights For Women",
-      "url": "https://stylo.pk/products/red-plain-tights-for-women-pt500013",
-      "reason": "Category mismatch: item is titled 'for women' but category is incorrectly specified as 'Men'."
-    }
-  ]
+  "rejected": []
 }
