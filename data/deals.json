@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T11:06:40+00:00",
-  "updated_label": "16 Dec 2026, 11:06 UTC",
+  "updated_at": "2026-12-17T04:46:25+00:00",
+  "updated_label": "17 Dec 2026, 04:46 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "limelight-u5462sh-ssh-227",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "edenrobe-boys-multi-hoodie-ebth5-022",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "beechtree-bt22601un004124-multi",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "stylo-red-plain-tights-for-women-pt500013",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "bata-851-6617",
@@ -148,7 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "bonanza-satrangi-wu3ppbs26li5j45",
@@ -169,7 +169,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -190,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "outfitters-f0375-509",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
       "id": "limelight-u5247su-3pc-256",
@@ -232,28 +232,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     },
     {
-      "id": "edenrobe-suede-jacket-emtj6-008",
+      "id": "edenrobe-embroidered-jacquard-suit-ewtked6-86274-",
       "brand": "edenrobe",
       "brand_slug": "edenrobe",
-      "title": "Suede Zip-up Jacket - EMTJ6-008",
-      "category": "Winter",
-      "original_price": 18000,
-      "sale_price": 12000,
-      "discount_percent": 33,
+      "title": "Embroidered Jacquard Suit - EWTKED6-86274-3P",
+      "category": "Women",
+      "original_price": 12989,
+      "sale_price": 8000,
+      "discount_percent": 38,
       "currency": "PKR",
-      "url": "https://edenrobe.com/products/suede-jacket-emtj6-008",
-      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/EMTJ6-008_2_6f2e4abd-bbdf-42e5-a93d-95529ae5c6ae.jpg?v=1796214162",
+      "url": "https://edenrobe.com/products/embroidered-jacquard-suit-ewtked6-86274-3p",
+      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/86274_1.webp?v=1783158873",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Suede Zip-up Jacket - EMTJ6-008 Rs.12000 (was Rs.18000, 33% off)",
+      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Embroidered Jacquard Suit - EWTKED6-86274-3P Rs.8000 (was Rs.12989, 38% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-16T11:07:17+00:00"
+      "verified_at": "2026-12-17T04:47:05+00:00"
     }
   ]
 }
