@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T12:27:09+00:00",
-  "updated_label": "17 Dec 2026, 12:27 UTC",
+  "updated_at": "2026-12-17T21:49:20+00:00",
+  "updated_label": "17 Dec 2026, 21:49 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "outfitters-f0411-509",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "limelight-u5462sh-ssh-227",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "edenrobe-boys-multi-hoodie-ebth5-022",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "beechtree-bt22601un004124-multi",
@@ -127,7 +127,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
+    },
+    {
+      "id": "servis-m-ac-0100450-black-grey",
+      "brand": "Servis",
+      "brand_slug": "servis",
+      "title": "Men Sneakers",
+      "category": "Footwear",
+      "original_price": 3199,
+      "sale_price": 2239,
+      "discount_percent": 30,
+      "currency": "PKR",
+      "url": "https://servis.pk/products/m-ac-0100450-black-grey",
+      "image_url": "https://cdn.shopify.com/s/files/1/0055/5525/7462/files/M-AC-0100450BLACK-GREY.jpg?v=1789737971",
+      "source": "shopify:sale",
+      "evidence": "Live storefront JSON https://servis.pk/collections/sale/products.json?limit=25: Men Sneakers Rs.2239 (was Rs.3199, 30% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "bata-851-6617",
@@ -148,7 +169,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "bonanza-satrangi-wu3ppbs26li5j45",
@@ -169,28 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
-    },
-    {
-      "id": "servis-m-ac-0100450-black-grey",
-      "brand": "Servis",
-      "brand_slug": "servis",
-      "title": "Men Sneakers",
-      "category": "Footwear",
-      "original_price": 3199,
-      "sale_price": 2399,
-      "discount_percent": 25,
-      "currency": "PKR",
-      "url": "https://servis.pk/products/m-ac-0100450-black-grey",
-      "image_url": "https://cdn.shopify.com/s/files/1/0055/5525/7462/files/M-AC-0100450BLACK-GREY.jpg?v=1789737971",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://servis.pk/collections/sale/products.json?limit=25: Men Sneakers Rs.2399 (was Rs.3199, 25% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "outfitters-f0375-509",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     },
     {
       "id": "limelight-u5238sh-ssh-610",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T12:27:47+00:00"
+      "verified_at": "2026-12-17T21:50:01+00:00"
     }
   ]
 }
