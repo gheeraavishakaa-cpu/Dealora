@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T21:49:20+00:00",
-  "updated_label": "17 Dec 2026, 21:49 UTC",
+  "updated_at": "2026-12-18T12:01:55+00:00",
+  "updated_label": "18 Dec 2026, 12:01 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "outfitters-f0411-509",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "limelight-u5462sh-ssh-227",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "edenrobe-boys-multi-hoodie-ebth5-022",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
+    },
+    {
+      "id": "bonanza-satrangi-wp3ppbw25b11d24",
+      "brand": "Bonanza Satrangi",
+      "brand_slug": "bonanza-satrangi",
+      "title": "Yellow-Self-Jacquard-3 Piece (WP3PPBW25B11D24)",
+      "category": "Women",
+      "original_price": 8990,
+      "sale_price": 4495,
+      "discount_percent": 50,
+      "currency": "PKR",
+      "url": "https://bonanzasatrangi.com/products/wp3ppbw25b11d24",
+      "image_url": "https://cdn.shopify.com/s/files/1/0872/1278/5848/files/WP3PPBW25B11D24_2_0e2886f6-4322-432a-a783-71530ccbebdf.jpg?v=1783596304",
+      "source": "shopify:sale",
+      "evidence": "Live storefront JSON https://bonanzasatrangi.com/collections/sale/products.json?limit=25: Yellow-Self-Jacquard-3 Piece (WP3PPBW25B11D24) Rs.4495 (was Rs.8990, 50% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "beechtree-bt22601un004124-multi",
@@ -127,7 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -148,7 +169,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "bata-851-6617",
@@ -169,28 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
-    },
-    {
-      "id": "bonanza-satrangi-wu3ppbs26li5j45",
-      "brand": "Bonanza Satrangi",
-      "brand_slug": "bonanza-satrangi",
-      "title": "White-Digital Printed Lawn-3 Piece (WU3PPBS26LI5J45)",
-      "category": "Women",
-      "original_price": 3990,
-      "sale_price": 2793,
-      "discount_percent": 30,
-      "currency": "PKR",
-      "url": "https://bonanzasatrangi.com/products/wu3ppbs26li5j45",
-      "image_url": "https://cdn.shopify.com/s/files/1/0872/1278/5848/files/WU3PPBS26LI5J45_2.jpg?v=1780484976",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://bonanzasatrangi.com/collections/sale/products.json?limit=25: White-Digital Printed Lawn-3 Piece (WU3PPBS26LI5J45) Rs.2793 (was Rs.3990, 30% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "outfitters-f0375-509",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     },
     {
       "id": "limelight-u5238sh-ssh-610",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-17T21:50:01+00:00"
+      "verified_at": "2026-12-18T12:02:32+00:00"
     }
   ]
 }
