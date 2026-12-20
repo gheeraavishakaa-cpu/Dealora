@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T03:47:32+00:00",
-  "updated_label": "20 Dec 2026, 03:47 UTC",
+  "updated_at": "2026-12-20T11:41:24+00:00",
+  "updated_label": "20 Dec 2026, 11:41 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "outfitters-f0411-509",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "limelight-u5462sh-ssh-227",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "edenrobe-boys-multi-hoodie-ebth5-022",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "beechtree-bt22601un004124-multi",
@@ -148,7 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -169,7 +169,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "bata-889-4058",
@@ -190,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
       "id": "outfitters-f0375-509",
@@ -232,10 +232,10 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     },
     {
-      "id": "limelight-u5247su-3pc-374",
+      "id": "limelight-u5247su-3pc-256",
       "brand": "Limelight",
       "brand_slug": "limelight",
       "title": "3 Piece Slub Khaddar Suit (Unstitched)",
@@ -244,8 +244,8 @@
       "sale_price": 2450,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/u5247su-3pc-374",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5247SU-3PC-374-3PieceSlubKhaddarSuit_Unstitched_1.jpg?v=1793706349",
+      "url": "https://www.limelight.pk/products/u5247su-3pc-256",
+      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5247SU-3PC-256-3PieceSlubKhaddarSuit_Unstitched_3.jpg?v=1793706296",
       "source": "shopify:sale",
       "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: 3 Piece Slub Khaddar Suit (Unstitched) Rs.2450 (was Rs.4899, 50% off)",
       "in_stock": true,
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-20T03:48:07+00:00"
+      "verified_at": "2026-12-20T11:42:02+00:00"
     }
   ]
 }
