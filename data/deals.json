@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T16:34:16+00:00",
-  "updated_label": "19 Dec 2026, 16:34 UTC",
+  "updated_at": "2026-12-20T03:47:32+00:00",
+  "updated_label": "20 Dec 2026, 03:47 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "outfitters-f0411-509",
@@ -43,28 +43,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
-      "id": "limelight-u5411su-3pc-091",
+      "id": "limelight-u5462sh-ssh-227",
       "brand": "Limelight",
       "brand_slug": "limelight",
-      "title": "3 Piece Khaddar Suit (Unstitched)",
+      "title": "Slub Khaddar Shirt (Unstitched)",
       "category": "Winter",
-      "original_price": 4499,
-      "sale_price": 2250,
+      "original_price": 1999,
+      "sale_price": 1000,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/u5411su-3pc-091",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5411SU-3PC-091-3PieceKhaddarSuit_Unstitched_2.jpg?v=1795516836",
+      "url": "https://www.limelight.pk/products/u5462sh-ssh-227",
+      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5462SH-SSH-227-SlubKhaddarShirt_Unstitched_1.jpg?v=1795519328",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: 3 Piece Khaddar Suit (Unstitched) Rs.2250 (was Rs.4499, 50% off)",
+      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Slub Khaddar Shirt (Unstitched) Rs.1000 (was Rs.1999, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "edenrobe-boys-multi-hoodie-ebth5-022",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "beechtree-bt22601un004124-multi",
@@ -148,7 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -169,28 +169,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
-      "id": "bata-851-6617",
+      "id": "bata-889-4058",
       "brand": "Bata",
       "brand_slug": "bata",
-      "title": "Power - Men",
+      "title": "Bata - Men",
       "category": "Footwear",
-      "original_price": 5999,
-      "sale_price": 4199,
+      "original_price": 2499,
+      "sale_price": 1749,
       "discount_percent": 30,
       "currency": "PKR",
-      "url": "https://www.bata.com.pk/products/851-6617",
-      "image_url": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/851-6617_-_1.webp?v=1778137082",
+      "url": "https://www.bata.com.pk/products/889-4058",
+      "image_url": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/889-4058-_1.jpg?v=1795511411",
       "source": "shopify:flash-sale",
-      "evidence": "Live storefront JSON https://www.bata.com.pk/collections/flash-sale/products.json?limit=25: Power - Men Rs.4199 (was Rs.5999, 30% off)",
+      "evidence": "Live storefront JSON https://www.bata.com.pk/collections/flash-sale/products.json?limit=25: Bata - Men Rs.1749 (was Rs.2499, 30% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
       "id": "outfitters-f0375-509",
@@ -232,28 +232,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     },
     {
-      "id": "limelight-u4957su-3pc-143",
+      "id": "limelight-u5247su-3pc-374",
       "brand": "Limelight",
       "brand_slug": "limelight",
-      "title": "3 Piece Slub Khaddar Paste Suit (Unstitched)",
+      "title": "3 Piece Slub Khaddar Suit (Unstitched)",
       "category": "Winter",
       "original_price": 4899,
       "sale_price": 2450,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/u4957su-3pc-143",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/U4957SU-3PC-143-3PieceSlubKhaddarPasteSuit_Unstitched_1_7ad61a58-3bf9-4f75-b2a8-32141c9f7224.jpg?v=1795516225",
+      "url": "https://www.limelight.pk/products/u5247su-3pc-374",
+      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/U5247SU-3PC-374-3PieceSlubKhaddarSuit_Unstitched_1.jpg?v=1793706349",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: 3 Piece Slub Khaddar Paste Suit (Unstitched) Rs.2450 (was Rs.4899, 50% off)",
+      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: 3 Piece Slub Khaddar Suit (Unstitched) Rs.2450 (was Rs.4899, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-19T16:34:56+00:00"
+      "verified_at": "2026-12-20T03:48:07+00:00"
     }
   ]
 }
