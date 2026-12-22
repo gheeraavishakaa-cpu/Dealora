@@ -1,61 +1,10 @@
 {
-  "run_at": "2026-12-21T14:21:09+00:00",
+  "run_at": "2026-12-22T00:05:57+00:00",
   "researched_candidates": 54,
   "curated_candidates": 12,
   "verified_count": 12,
   "rejected_count": 0,
   "new_offers_detected": true,
-  "news_signals": [
-    {
-      "title": "Cover Story – The Prêt Effect - Aurora Magazine",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBbHJ1QXl3aTVVcVhvWGEtdXFsN2xhREFEY2ZVTFFPRVJiX2M1STE1ZUhwUXp6TEtKNzZ2RGd1Nk44eG5XVGpsdHZUT0drR0hTSXNmbWNWc0stLVRBWXR0MTVMTWZKS3ZwclZqU2h1Sm1ndw?oc=5",
-      "pubDate": "Wed, 28 Oct 2015 07:00:00 GMT"
-    },
-    {
-      "title": "Women's Clothing Brands in Pakistan: Top Labels and Trends - Global Sources",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUwxdW1ieVdmS01tdzc3UHZOQVk4RjczTW50ZWx5cjdvdGVVbEw3dnVHazRIaWIwMEdtcVpqdDZlNkxRN2dxU25TMml0bEUwbjI4RVF2cE5sblRpaFVZU2VfX0hNVjV1NU92d0tlZ1hZTjVmSGhiUkNnNy1LYzg5V2NCTUkxX0FnRndZMllDVEZ6d0lFLXhVUkZzWFNtQQ?oc=5",
-      "pubDate": "Mon, 03 Nov 2025 08:00:00 GMT"
-    },
-    {
-      "title": "10 Top Pakistani Designers famous for Lawn Collections - DESIblitz",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzNsRmNVQXdNSkplUWFCTTg2WW5heTE0dnF5QUgwVTNwQ3JYTXBXem9JTFNNMXZ4RldUSEwwcnlETF9uOElCZEFDbzBlTDA0MmVtaWlzYVdDc0hadkZ6NFlEWEpoUkU4QUEySHVJWG1YbG55aHJuQXZoM01iaDBYYy1yUHpSWmZvRFlYNkQ0aTRKZw?oc=5",
-      "pubDate": "Wed, 15 Jan 2020 08:00:00 GMT"
-    },
-    {
-      "title": "Limelight Celebrates Independence Day with Spectacular Sale - ProPakistani",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjRYdjlpMUhLSTd5bnpUOS1qdVl0cVNvMC1jTzlLNThPcDVLV2o5NkpHTHJlVWhpOFlDbGw1bk5MUGZfLTNtbHAxRjJHNE91dTJjRXhITHhkbnJ3RmlBQTZZUjZZVmVUclVwTTFfMU5jWjZ6dWo5djZGNy1pSnlYamZiMFVRTmRnZzVmZTlzUVUzV00?oc=5",
-      "pubDate": "Wed, 09 Aug 2023 07:00:00 GMT"
-    },
-    {
-      "title": "Top 10 Outlets To Buy Branded Clothes In Pakistan In 2021 - Dispatch News Desk - DND",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUm85Ql9oSlJXUThDb3pzb0hZdmdObnJzdkJQY0h3SW5ici1kczlHSl9DekhvcmlWSmw2X1hxTXFsNjdScWRPN1VKNVR3dHJkaHZpcTBzaS1zY3NzaWZYUzJSTjJoVTdCaXRIRmM2OVhpYWhaQnRvZEVXN214QTEwN3JGQTREQXhfRnlFTA?oc=5",
-      "pubDate": "Wed, 28 Jul 2021 07:00:00 GMT"
-    },
-    {
-      "title": "Fall/Winter Collection By Sapphire- Pictures, Prices and More - ProPakistani",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS1gwbUhLNklMeE9Lb0hndlN5cDNsdVRvRGhmcHBRYmNveXQ0b3I4N2hkSmJYR3NjSjNjMXVDUlJYTl8xcHhFcVZkc2h3Qk90QWNnRWhoeDBGS0RkM2J0SWpmNWoyUFltRjNudDk0cVBDQUNNY092VG5sa1ZSa0l5aU11TkVnSXRpbW0yRHV5dkR4MjQ?oc=5",
-      "pubDate": "Wed, 11 Oct 2023 07:00:00 GMT"
-    },
-    {
-      "title": "Nishat Linen’s New Summer Collection ‘Barg’- Pictures, Price and More - ProPakistani",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkVnd2RUa2xocVppc3AtdTJlRXJQRFJSZnhUMEpab2stMFE1RWk4ZllaM3d6ZmRJamNjVnNIQWxsa0lhVWVnRE1JV3RDRjF2RzJFb2RUZEdpbjJnTDJxZXV4WkNWRkNnZE9vN2dfWXFydFFlbUliUHN0S1pPNzYtOUhZdXVKTjB3czBXalpDd2gzcTU0aTFacHBn?oc=5",
-      "pubDate": "Wed, 26 Jul 2023 07:00:00 GMT"
-    },
-    {
-      "title": "Sapphire Unstitched Festive II- Pictures, Prices and More - ProPakistani",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDhldE5WZ1U0NGF2MEZaNUlyajRRYW1oN0I2MUVaY19QTTRxM1A4M1NKVmRfSFFIRE9mNU1UQ053WnhWRi1yN1dnVVZzQ19ZY09HcFdLdDUwUVRJMHp1REZFWEdqNW04Z3Y0LTh0czVrZWdMc29Ra0NQaGd3Vlg0bWszNVFQRTdjRnRpNmZn?oc=5",
-      "pubDate": "Fri, 08 Dec 2023 08:00:00 GMT"
-    },
-    {
-      "title": "Alkaram Fall Winter Unstitched 2023 Collection – Prices, Pictures and More - ProPakistani",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWEdXSVJBOVA2eEI4R0FuN2ZOeHhXNkpMV3RjSWtGMG1UQmxudlZ1UFpfZmM2Z2RaTEdIUk1JTHVKMVNTbjJVOUFuYWpiUTFiYzJaNG43US1RQWVfVEhMWTVqcmpJNHZ6azdtN2pzZFFfTVlrMjJRMnNsZ2hpdERTLUxCUTN2MkVjaldoUUNaQU9yVkhJMGxDd0x3U2ZxMGJHX1Yw?oc=5",
-      "pubDate": "Wed, 11 Oct 2023 07:00:00 GMT"
-    },
-    {
-      "title": "CrossStitch Khaddar and Linen Collection- Pictures, Prices and More - ProPakistani",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS2NnX2RHS1dHVUs4WU10WnE3a3pYZUxQNVU5ZS00TkotNFVKTUE0RXpSUU9oUjNnR3V4YVhDZDdFWW83M1pvQ0duR040aktvay15VGVJYVVEMUtmTVBOTjVVcDRxN1YyT0V2SmdEOVJKV2d6RFpzVnU1c2RJNlJPY0owY3lYekpiUjJlbjM5R0RxTFMzZ2NXeHkzOA?oc=5",
-      "pubDate": "Thu, 19 Oct 2023 07:00:00 GMT"
-    }
-  ],
+  "news_signals": [],
   "rejected": []
 }
