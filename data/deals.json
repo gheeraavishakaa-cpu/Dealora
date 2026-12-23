@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T13:10:08+00:00",
-  "updated_label": "23 Dec 2026, 13:10 UTC",
+  "updated_at": "2026-12-23T22:36:39+00:00",
+  "updated_label": "23 Dec 2026, 22:36 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
+    },
+    {
+      "id": "outfitters-f0449-509",
+      "brand": "Outfitters",
+      "brand_slug": "outfitters",
+      "title": "Relaxed Fit Jeans",
+      "category": "Kids",
+      "original_price": 4490,
+      "sale_price": 2190,
+      "discount_percent": 51,
+      "currency": "PKR",
+      "url": "https://outfitters.com.pk/products/f0449-509",
+      "image_url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0449509630_2.jpg?v=1792045357",
+      "source": "shopify:6-14-years-junior-boy-jeans-sale",
+      "evidence": "Live storefront JSON https://outfitters.com.pk/collections/6-14-years-junior-boy-jeans-sale/products.json?limit=25: Relaxed Fit Jeans Rs.2190 (was Rs.4490, 51% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "limelight-r153701-fre-227",
@@ -43,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "edenrobe-boys-multi-hoodie-ebth5-022",
@@ -64,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -85,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -106,28 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
-    },
-    {
-      "id": "outfitters-f0438-509",
-      "brand": "Outfitters",
-      "brand_slug": "outfitters",
-      "title": "Slim Fit Jeans",
-      "category": "Kids",
-      "original_price": 4990,
-      "sale_price": 2490,
-      "discount_percent": 50,
-      "currency": "PKR",
-      "url": "https://outfitters.com.pk/products/f0438-509",
-      "image_url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0438509630_2.jpg?v=1788522912",
-      "source": "shopify:6-14-years-junior-boy-jeans-sale",
-      "evidence": "Live storefront JSON https://outfitters.com.pk/collections/6-14-years-junior-boy-jeans-sale/products.json?limit=25: Slim Fit Jeans Rs.2490 (was Rs.4990, 50% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
@@ -148,7 +148,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
+    },
+    {
+      "id": "nishat-linen-roenari-r24ss03770-orange",
+      "brand": "Nishat Linen",
+      "brand_slug": "nishat-linen",
+      "title": "Orange Chappal-445382906",
+      "category": "Footwear",
+      "original_price": 6490,
+      "sale_price": 3894,
+      "discount_percent": 40,
+      "currency": "PKR",
+      "url": "https://nishatlinen.com/products/roenari-r24ss03770-orange",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000445382906_1.jpg?v=1768476384",
+      "source": "shopify:accesories-sale26",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Orange Chappal-445382906 Rs.3894 (was Rs.6490, 40% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -169,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "bata-889-4058",
@@ -190,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
       "id": "stylo-multy-leather-khussa-for-ladies-ec8995",
@@ -211,49 +232,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     },
     {
-      "id": "limelight-r2041st-fre-283",
-      "brand": "Limelight",
-      "brand_slug": "limelight",
-      "title": "Woolen Co-ord Set",
-      "category": "Winter",
-      "original_price": 13990,
-      "sale_price": 6995,
+      "id": "outfitters-f0438-509",
+      "brand": "Outfitters",
+      "brand_slug": "outfitters",
+      "title": "Slim Fit Jeans",
+      "category": "Kids",
+      "original_price": 4990,
+      "sale_price": 2490,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/r2041st-fre-283",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/R2041ST-FRE-283-WoolenCo-ordSet_1.jpg?v=1796993959",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Woolen Co-ord Set Rs.6995 (was Rs.13990, 50% off)",
+      "url": "https://outfitters.com.pk/products/f0438-509",
+      "image_url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0438509630_2.jpg?v=1788522912",
+      "source": "shopify:6-14-years-junior-boy-jeans-sale",
+      "evidence": "Live storefront JSON https://outfitters.com.pk/collections/6-14-years-junior-boy-jeans-sale/products.json?limit=25: Slim Fit Jeans Rs.2490 (was Rs.4990, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
-    },
-    {
-      "id": "edenrobe-embroidered-jacquard-suit-ewtked6-86274-",
-      "brand": "edenrobe",
-      "brand_slug": "edenrobe",
-      "title": "Embroidered Jacquard Suit - EWTKED6-86274-3P",
-      "category": "Women",
-      "original_price": 12989,
-      "sale_price": 8000,
-      "discount_percent": 38,
-      "currency": "PKR",
-      "url": "https://edenrobe.com/products/embroidered-jacquard-suit-ewtked6-86274-3p",
-      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/86274_1.webp?v=1783158873",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Embroidered Jacquard Suit - EWTKED6-86274-3P Rs.8000 (was Rs.12989, 38% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-23T13:10:49+00:00"
+      "verified_at": "2026-12-23T22:37:14+00:00"
     }
   ]
 }
