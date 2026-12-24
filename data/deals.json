@@ -1,8 +1,29 @@
 {
-  "updated_at": "2026-12-24T13:18:39+00:00",
-  "updated_label": "24 Dec 2026, 13:18 UTC",
+  "updated_at": "2026-12-24T22:31:14+00:00",
+  "updated_label": "24 Dec 2026, 22:31 UTC",
   "total_deals": 12,
   "deals": [
+    {
+      "id": "edenrobe-boys-dark-green-hoodie-ebth5-018",
+      "brand": "edenrobe",
+      "brand_slug": "edenrobe",
+      "title": "All Over Print Hoodie - EBTH5-018",
+      "category": "Kids",
+      "original_price": 4990,
+      "sale_price": 2000,
+      "discount_percent": 60,
+      "currency": "PKR",
+      "url": "https://edenrobe.com/products/boys-dark-green-hoodie-ebth5-018",
+      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/EBTH5-018_4.jpg?v=1761903830",
+      "source": "shopify:sale",
+      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: All Over Print Hoodie - EBTH5-018 Rs.2000 (was Rs.4990, 60% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-24T22:31:47+00:00"
+    },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
       "brand": "Stylo",
@@ -22,28 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
-    },
-    {
-      "id": "edenrobe-boys-navy-blue-sweater-ebtswt5-013",
-      "brand": "edenrobe",
-      "brand_slug": "edenrobe",
-      "title": "Sleeveless Woolen Sweater - EBTSWT5-013",
-      "category": "Kids",
-      "original_price": 6990,
-      "sale_price": 3000,
-      "discount_percent": 57,
-      "currency": "PKR",
-      "url": "https://edenrobe.com/products/boys-navy-blue-sweater-ebtswt5-013",
-      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/SAB08297EBTSWT5-013.webp?v=1763193293",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Sleeveless Woolen Sweater - EBTSWT5-013 Rs.3000 (was Rs.6990, 57% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "limelight-r153701-fre-227",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "outfitters-f0438-509",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
@@ -148,28 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
-    },
-    {
-      "id": "nishat-linen-roenari-r24ss03770-orange",
-      "brand": "Nishat Linen",
-      "brand_slug": "nishat-linen",
-      "title": "Orange Chappal-445382906",
-      "category": "Footwear",
-      "original_price": 6490,
-      "sale_price": 3894,
-      "discount_percent": 40,
-      "currency": "PKR",
-      "url": "https://nishatlinen.com/products/roenari-r24ss03770-orange",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000445382906_1.jpg?v=1768476384",
-      "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Orange Chappal-445382906 Rs.3894 (was Rs.6490, 40% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -190,7 +169,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "bata-889-4058",
@@ -211,7 +190,49 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
+    },
+    {
+      "id": "nishat-linen-nl26-10-black",
+      "brand": "Nishat Linen",
+      "brand_slug": "nishat-linen",
+      "title": "Black Long Coat-1719440103",
+      "category": "Winter",
+      "original_price": 17990,
+      "sale_price": 12593,
+      "discount_percent": 30,
+      "currency": "PKR",
+      "url": "https://nishatlinen.com/products/nl26-10-black",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/001719440103-_1.jpg?v=1795607145",
+      "source": "shopify:accesories-sale26",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Black Long Coat-1719440103 Rs.12593 (was Rs.17990, 30% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-24T22:31:47+00:00"
+    },
+    {
+      "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
+      "brand": "edenrobe",
+      "brand_slug": "edenrobe",
+      "title": "Embroidered Viscose Suit - EWTKED6-84120-3P",
+      "category": "Women",
+      "original_price": 11990,
+      "sale_price": 8000,
+      "discount_percent": 33,
+      "currency": "PKR",
+      "url": "https://edenrobe.com/products/pret-embroidered-viscose-suit-ewtked6-84120-3p",
+      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/84120_1_80d5fc3a-bbd7-4cdb-8cd8-63f0319bb414.webp?v=1780304838",
+      "source": "shopify:sale",
+      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Embroidered Viscose Suit - EWTKED6-84120-3P Rs.8000 (was Rs.11990, 33% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-24T22:31:47+00:00"
     },
     {
       "id": "stylo-multy-leather-khussa-for-ladies-ec8995",
@@ -232,28 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
-    },
-    {
-      "id": "edenrobe-printed-cambric-shirt-trouser-egtkp6-740",
-      "brand": "edenrobe",
-      "brand_slug": "edenrobe",
-      "title": "Printed Cambric Co-Ord Set - EGTKP6-74057ST",
-      "category": "Kids",
-      "original_price": 6991,
-      "sale_price": 3000,
-      "discount_percent": 57,
-      "currency": "PKR",
-      "url": "https://edenrobe.com/products/printed-cambric-shirt-trouser-egtkp6-74057st",
-      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/EGTKP6-74057ST_2.webp?v=1784009988",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Printed Cambric Co-Ord Set - EGTKP6-74057ST Rs.3000 (was Rs.6991, 57% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-24T13:19:16+00:00"
+      "verified_at": "2026-12-24T22:31:47+00:00"
     }
   ]
 }
