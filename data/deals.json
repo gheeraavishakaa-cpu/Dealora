@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T22:31:14+00:00",
-  "updated_label": "24 Dec 2026, 22:31 UTC",
+  "updated_at": "2026-12-25T13:07:38+00:00",
+  "updated_label": "25 Dec 2026, 13:07 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "limelight-r153701-fre-227",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "outfitters-f0438-509",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
@@ -148,7 +148,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
+    },
+    {
+      "id": "nishat-linen-ys-mc-bx-4-s26-blue",
+      "brand": "Nishat Linen",
+      "brand_slug": "nishat-linen",
+      "title": "Blue Women Scarf-447362108",
+      "category": "Bags & Accessories",
+      "original_price": 3490,
+      "sale_price": 2094,
+      "discount_percent": 40,
+      "currency": "PKR",
+      "url": "https://nishatlinen.com/products/ys-mc-bx-4-s26-blue",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000447362108_1.jpg?v=1785412090",
+      "source": "shopify:accesories-sale26",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Blue Women Scarf-447362108 Rs.2094 (was Rs.3490, 40% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -169,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "bata-889-4058",
@@ -190,28 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
-    },
-    {
-      "id": "nishat-linen-nl26-10-black",
-      "brand": "Nishat Linen",
-      "brand_slug": "nishat-linen",
-      "title": "Black Long Coat-1719440103",
-      "category": "Winter",
-      "original_price": 17990,
-      "sale_price": 12593,
-      "discount_percent": 30,
-      "currency": "PKR",
-      "url": "https://nishatlinen.com/products/nl26-10-black",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/001719440103-_1.jpg?v=1795607145",
-      "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Black Long Coat-1719440103 Rs.12593 (was Rs.17990, 30% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     },
     {
       "id": "stylo-multy-leather-khussa-for-ladies-ec8995",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-24T22:31:47+00:00"
+      "verified_at": "2026-12-25T13:08:17+00:00"
     }
   ]
 }
