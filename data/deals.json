@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T13:07:38+00:00",
-  "updated_label": "25 Dec 2026, 13:07 UTC",
+  "updated_at": "2026-12-26T04:43:59+00:00",
+  "updated_label": "26 Dec 2026, 04:43 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
@@ -43,28 +43,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
-      "id": "limelight-r153701-fre-227",
+      "id": "limelight-a5158st-xsl-002",
       "brand": "Limelight",
       "brand_slug": "limelight",
-      "title": "Crew-Neck Sweater",
+      "title": "2 Piece Slub Khaddar Suit- Embroidered (Pret)",
       "category": "Winter",
-      "original_price": 6990,
-      "sale_price": 3495,
+      "original_price": 14990,
+      "sale_price": 7495,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/r153701-fre-227",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_1.jpg?v=1797847532",
+      "url": "https://www.limelight.pk/products/a5158st-xsl-002",
+      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/A5158ST-SML-002-2PieceSlubKhaddarSuit-Embroidered_Pret_1_84c9077e-da3c-426d-8484-26330b65dee4.jpg?v=1797328917",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Crew-Neck Sweater Rs.3495 (was Rs.6990, 50% off)",
+      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: 2 Piece Slub Khaddar Suit- Embroidered (Pret) Rs.7495 (was Rs.14990, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "outfitters-f0438-509",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
@@ -148,7 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "nishat-linen-ys-mc-bx-4-s26-blue",
@@ -169,7 +169,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -190,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "bata-889-4058",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     },
     {
       "id": "stylo-multy-leather-khussa-for-ladies-ec8995",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-25T13:08:17+00:00"
+      "verified_at": "2026-12-26T04:44:33+00:00"
     }
   ]
 }
