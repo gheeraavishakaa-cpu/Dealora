@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T04:30:34+00:00",
-  "updated_label": "27 Dec 2026, 04:30 UTC",
+  "updated_at": "2026-12-27T12:43:06+00:00",
+  "updated_label": "27 Dec 2026, 12:43 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "limelight-a5158st-xsl-002",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
@@ -148,7 +148,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
+    },
+    {
+      "id": "nishat-linen-ys-mc-bx-19-s26-black",
+      "brand": "Nishat Linen",
+      "brand_slug": "nishat-linen",
+      "title": "Black Women Scarf-447492103",
+      "category": "Bags & Accessories",
+      "original_price": 2990,
+      "sale_price": 1794,
+      "discount_percent": 40,
+      "currency": "PKR",
+      "url": "https://nishatlinen.com/products/ys-mc-bx-19-s26-black",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000447492103-_7.jpg?v=1783406040",
+      "source": "shopify:accesories-sale26",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Black Women Scarf-447492103 Rs.1794 (was Rs.2990, 40% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -169,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "bata-551-6680",
@@ -190,28 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
-    },
-    {
-      "id": "nishat-linen-yc-yl-26c-1-beige",
-      "brand": "Nishat Linen",
-      "brand_slug": "nishat-linen",
-      "title": "Beige Long Sweater-1719090118",
-      "category": "Winter",
-      "original_price": 10990,
-      "sale_price": 7693,
-      "discount_percent": 30,
-      "currency": "PKR",
-      "url": "https://nishatlinen.com/products/yc-yl-26c-1-beige",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/001719090118-_1.jpg?v=1790763548",
-      "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Beige Long Sweater-1719090118 Rs.7693 (was Rs.10990, 30% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
       "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
@@ -232,28 +232,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     },
     {
-      "id": "stylo-multy-leather-khussa-for-ladies-ec8995",
+      "id": "stylo-yellow-leather-khussa-for-ladies-ec8925",
       "brand": "Stylo",
       "brand_slug": "stylo",
-      "title": "Multy Leather Khussa For Ladies EC8995",
+      "title": "Yellow Leather Khussa For Ladies EC8925",
       "category": "Footwear",
       "original_price": 2600,
       "sale_price": 1199,
       "discount_percent": 54,
       "currency": "PKR",
-      "url": "https://stylo.pk/products/multy-leather-khussa-for-ladies-ec8995",
-      "image_url": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/EC899510_1.webp?v=1793685878",
+      "url": "https://stylo.pk/products/yellow-leather-khussa-for-ladies-ec8925",
+      "image_url": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/EC892520_2.webp?v=1793093935",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://stylo.pk/collections/sale/products.json?limit=25: Multy Leather Khussa For Ladies EC8995 Rs.1199 (was Rs.2600, 54% off)",
+      "evidence": "Live storefront JSON https://stylo.pk/collections/sale/products.json?limit=25: Yellow Leather Khussa For Ladies EC8925 Rs.1199 (was Rs.2600, 54% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T04:31:10+00:00"
+      "verified_at": "2026-12-27T12:43:44+00:00"
     }
   ]
 }
