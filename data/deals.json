@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T21:25:38+00:00",
-  "updated_label": "26 Dec 2026, 21:25 UTC",
+  "updated_at": "2026-12-27T04:30:34+00:00",
+  "updated_label": "27 Dec 2026, 04:30 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "limelight-a5158st-xsl-002",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
@@ -148,7 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -169,28 +169,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
-      "id": "bata-889-4058",
+      "id": "bata-551-6680",
       "brand": "Bata",
       "brand_slug": "bata",
-      "title": "Bata - Men",
+      "title": "Power - Women",
       "category": "Footwear",
-      "original_price": 2499,
-      "sale_price": 1749,
+      "original_price": 3999,
+      "sale_price": 2799,
       "discount_percent": 30,
       "currency": "PKR",
-      "url": "https://www.bata.com.pk/products/889-4058",
-      "image_url": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/889-4058-_1.jpg?v=1795511411",
+      "url": "https://www.bata.com.pk/products/551-6680",
+      "image_url": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-6680-_2.webp?v=1795435059",
       "source": "shopify:flash-sale",
-      "evidence": "Live storefront JSON https://www.bata.com.pk/collections/flash-sale/products.json?limit=25: Bata - Men Rs.1749 (was Rs.2499, 30% off)",
+      "evidence": "Live storefront JSON https://www.bata.com.pk/collections/flash-sale/products.json?limit=25: Power - Women Rs.2799 (was Rs.3999, 30% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "nishat-linen-yc-yl-26c-1-beige",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     },
     {
       "id": "stylo-multy-leather-khussa-for-ladies-ec8995",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-26T21:26:14+00:00"
+      "verified_at": "2026-12-27T04:31:10+00:00"
     }
   ]
 }
