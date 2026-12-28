@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T21:54:30+00:00",
-  "updated_label": "27 Dec 2026, 21:54 UTC",
+  "updated_at": "2026-12-28T15:40:08+00:00",
+  "updated_label": "28 Dec 2026, 15:40 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,28 +64,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
-      "id": "limelight-a5158st-xsl-002",
+      "id": "limelight-r1558st-fre-168",
       "brand": "Limelight",
       "brand_slug": "limelight",
-      "title": "2 Piece Slub Khaddar Suit- Embroidered (Pret)",
+      "title": "Woolen Co-ord Set",
       "category": "Winter",
-      "original_price": 14990,
-      "sale_price": 7495,
+      "original_price": 12990,
+      "sale_price": 6495,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/a5158st-xsl-002",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/A5158ST-SML-002-2PieceSlubKhaddarSuit-Embroidered_Pret_1_84c9077e-da3c-426d-8484-26330b65dee4.jpg?v=1797328917",
+      "url": "https://www.limelight.pk/products/r1558st-fre-168",
+      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_2.jpg?v=1796993226",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: 2 Piece Slub Khaddar Suit- Embroidered (Pret) Rs.7495 (was Rs.14990, 50% off)",
+      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Woolen Co-ord Set Rs.6495 (was Rs.12990, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,13 +127,13 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
       "brand": "Beechtree",
       "brand_slug": "beechtree",
-      "title": "3 PIECE EMBROIDERED KHADDAR SUIT-FAUX BLOOM (UNSTITCHED)",
+      "title": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-FAUX BLOOM (UNSTITCHED)",
       "category": "Winter",
       "original_price": 6990,
       "sale_price": 4194,
@@ -142,34 +142,13 @@
       "url": "https://beechtree.pk/products/bt22601un004191-multi",
       "image_url": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_1.jpg?v=1794471465",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED KHADDAR SUIT-FAUX BLOOM (UNSTITCHED) Rs.4194 (was Rs.6990, 40% off)",
+      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-FAUX BLOOM (UNSTITCHED) Rs.4194 (was Rs.6990, 40% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
-    },
-    {
-      "id": "nishat-linen-gb-nfr-n-05-s26-black",
-      "brand": "Nishat Linen",
-      "brand_slug": "nishat-linen",
-      "title": "Black Shoulder Bag-449092103",
-      "category": "Bags & Accessories",
-      "original_price": 10990,
-      "sale_price": 6594,
-      "discount_percent": 40,
-      "currency": "PKR",
-      "url": "https://nishatlinen.com/products/gb-nfr-n-05-s26-black",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000449092103-_6.jpg?v=1777453739",
-      "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Black Shoulder Bag-449092103 Rs.6594 (was Rs.10990, 40% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "bata-551-6680",
@@ -190,7 +169,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
+    },
+    {
+      "id": "nishat-linen-ys-az-az-06-w26-maroon",
+      "brand": "Nishat Linen",
+      "brand_slug": "nishat-linen",
+      "title": "Maroon Cape Shawl-1721252122",
+      "category": "Winter",
+      "original_price": 6990,
+      "sale_price": 4893,
+      "discount_percent": 30,
+      "currency": "PKR",
+      "url": "https://nishatlinen.com/products/ys-az-az-06-w26-maroon",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/001721252122-_2_c2b35248-0bff-48c3-a0c0-9ed9dae753ff.jpg?v=1793276215",
+      "source": "shopify:accesories-sale26",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Maroon Cape Shawl-1721252122 Rs.4893 (was Rs.6990, 30% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     },
     {
       "id": "stylo-yellow-leather-khussa-for-ladies-ec8925",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-27T21:55:04+00:00"
+      "verified_at": "2026-12-28T15:40:44+00:00"
     }
   ]
 }
