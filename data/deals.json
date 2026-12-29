@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T15:40:08+00:00",
-  "updated_label": "28 Dec 2026, 15:40 UTC",
+  "updated_at": "2026-12-29T01:30:40+00:00",
+  "updated_label": "29 Dec 2026, 01:30 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "limelight-r1558st-fre-168",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "beechtree-bt22601un004191-multi",
@@ -148,7 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "bata-551-6680",
@@ -169,28 +169,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
-      "id": "nishat-linen-ys-az-az-06-w26-maroon",
+      "id": "nishat-linen-ys-az-az-12-w26-beige",
       "brand": "Nishat Linen",
       "brand_slug": "nishat-linen",
-      "title": "Maroon Cape Shawl-1721252122",
+      "title": "Beige Cape Shawl-1721272118",
       "category": "Winter",
       "original_price": 6990,
       "sale_price": 4893,
       "discount_percent": 30,
       "currency": "PKR",
-      "url": "https://nishatlinen.com/products/ys-az-az-06-w26-maroon",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/001721252122-_2_c2b35248-0bff-48c3-a0c0-9ed9dae753ff.jpg?v=1793276215",
+      "url": "https://nishatlinen.com/products/ys-az-az-12-w26-beige",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/001721272118-_4.jpg?v=1793276930",
       "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Maroon Cape Shawl-1721252122 Rs.4893 (was Rs.6990, 30% off)",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Beige Cape Shawl-1721272118 Rs.4893 (was Rs.6990, 30% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     },
     {
       "id": "stylo-yellow-leather-khussa-for-ladies-ec8925",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-28T15:40:44+00:00"
+      "verified_at": "2026-12-29T01:31:17+00:00"
     }
   ]
 }
