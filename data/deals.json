@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T01:30:40+00:00",
-  "updated_label": "29 Dec 2026, 01:30 UTC",
+  "updated_at": "2026-12-29T14:37:17+00:00",
+  "updated_label": "29 Dec 2026, 14:37 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,28 +64,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
-      "id": "limelight-r1558st-fre-168",
+      "id": "limelight-r153701-fre-227",
       "brand": "Limelight",
       "brand_slug": "limelight",
-      "title": "Woolen Co-ord Set",
+      "title": "Crew-Neck Sweater",
       "category": "Winter",
-      "original_price": 12990,
-      "sale_price": 6495,
+      "original_price": 6990,
+      "sale_price": 3495,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/r1558st-fre-168",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1558ST-FRE-168-WoolenCo-ordSet_2.jpg?v=1796993226",
+      "url": "https://www.limelight.pk/products/r153701-fre-227",
+      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_1.jpg?v=1797847532",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Woolen Co-ord Set Rs.6495 (was Rs.12990, 50% off)",
+      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Crew-Neck Sweater Rs.3495 (was Rs.6990, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,28 +127,49 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
-      "id": "beechtree-bt22601un004191-multi",
+      "id": "beechtree-bt22601un004071-multi",
       "brand": "Beechtree",
       "brand_slug": "beechtree",
-      "title": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-FAUX BLOOM (UNSTITCHED)",
+      "title": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED)",
       "category": "Winter",
-      "original_price": 6990,
-      "sale_price": 4194,
+      "original_price": 6490,
+      "sale_price": 3894,
       "discount_percent": 40,
       "currency": "PKR",
-      "url": "https://beechtree.pk/products/bt22601un004191-multi",
-      "image_url": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004191_1.jpg?v=1794471465",
+      "url": "https://beechtree.pk/products/bt22601un004071-multi",
+      "image_url": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004071_1_37b6c206-5f81-497e-add2-b420fbdb07c9.jpg?v=1794163927",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-FAUX BLOOM (UNSTITCHED) Rs.4194 (was Rs.6990, 40% off)",
+      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED) Rs.3894 (was Rs.6490, 40% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
+    },
+    {
+      "id": "nishat-linen-roenari-r23ss06940-pink",
+      "brand": "Nishat Linen",
+      "brand_slug": "nishat-linen",
+      "title": "Pink Chappal-445292905",
+      "category": "Footwear",
+      "original_price": 6690,
+      "sale_price": 4014,
+      "discount_percent": 40,
+      "currency": "PKR",
+      "url": "https://nishatlinen.com/products/roenari-r23ss06940-pink",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000445292905_4.jpg?v=1768476660",
+      "source": "shopify:accesories-sale26",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Pink Chappal-445292905 Rs.4014 (was Rs.6690, 40% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "bata-551-6680",
@@ -169,28 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
-    },
-    {
-      "id": "nishat-linen-ys-az-az-12-w26-beige",
-      "brand": "Nishat Linen",
-      "brand_slug": "nishat-linen",
-      "title": "Beige Cape Shawl-1721272118",
-      "category": "Winter",
-      "original_price": 6990,
-      "sale_price": 4893,
-      "discount_percent": 30,
-      "currency": "PKR",
-      "url": "https://nishatlinen.com/products/ys-az-az-12-w26-beige",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/001721272118-_4.jpg?v=1793276930",
-      "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Beige Cape Shawl-1721272118 Rs.4893 (was Rs.6990, 30% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     },
     {
       "id": "stylo-yellow-leather-khussa-for-ladies-ec8925",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T01:31:17+00:00"
+      "verified_at": "2026-12-29T14:37:52+00:00"
     }
   ]
 }
