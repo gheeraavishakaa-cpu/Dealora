@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T14:37:17+00:00",
-  "updated_label": "29 Dec 2026, 14:37 UTC",
+  "updated_at": "2026-12-30T13:43:33+00:00",
+  "updated_label": "30 Dec 2026, 13:43 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -10,40 +10,40 @@
       "title": "All Over Print Hoodie - EBTH5-018",
       "category": "Kids",
       "original_price": 4990,
-      "sale_price": 2000,
-      "discount_percent": 60,
+      "sale_price": 1500,
+      "discount_percent": 70,
       "currency": "PKR",
       "url": "https://edenrobe.com/products/boys-dark-green-hoodie-ebth5-018",
       "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/EBTH5-018_4.jpg?v=1761903830",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: All Over Print Hoodie - EBTH5-018 Rs.2000 (was Rs.4990, 60% off)",
+      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: All Over Print Hoodie - EBTH5-018 Rs.1500 (was Rs.4990, 70% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
-      "id": "stylo-orange-leather-khussa-for-ladies-ec8926",
+      "id": "stylo-men-casual-chappal-mn004548",
       "brand": "Stylo",
       "brand_slug": "stylo",
-      "title": "Orange Leather Khussa For Ladies EC8926",
+      "title": "Men Casual Crocs - MN004548",
       "category": "Footwear",
-      "original_price": 2800,
-      "sale_price": 1199,
-      "discount_percent": 57,
+      "original_price": 2400,
+      "sale_price": 999,
+      "discount_percent": 58,
       "currency": "PKR",
-      "url": "https://stylo.pk/products/orange-leather-khussa-for-ladies-ec8926",
-      "image_url": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/EC892625_2.webp?v=1793093937",
+      "url": "https://stylo.pk/products/men-casual-chappal-mn004548",
+      "image_url": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/MN004548_1.webp?v=1793629302",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://stylo.pk/collections/sale/products.json?limit=25: Orange Leather Khussa For Ladies EC8926 Rs.1199 (was Rs.2800, 57% off)",
+      "evidence": "Live storefront JSON https://stylo.pk/collections/sale/products.json?limit=25: Men Casual Crocs - MN004548 Rs.999 (was Rs.2400, 58% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
       "id": "limelight-r153701-fre-227",
@@ -85,7 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
       "id": "generation-s26t6180",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
       "id": "beechtree-bt22601un004071-multi",
@@ -148,28 +148,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
-      "id": "nishat-linen-roenari-r23ss06940-pink",
+      "id": "nishat-linen-roenari-r918-off-white",
       "brand": "Nishat Linen",
       "brand_slug": "nishat-linen",
-      "title": "Pink Chappal-445292905",
+      "title": "Off White Chappal-445262918",
       "category": "Footwear",
-      "original_price": 6690,
-      "sale_price": 4014,
+      "original_price": 7490,
+      "sale_price": 4494,
       "discount_percent": 40,
       "currency": "PKR",
-      "url": "https://nishatlinen.com/products/roenari-r23ss06940-pink",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000445292905_4.jpg?v=1768476660",
+      "url": "https://nishatlinen.com/products/roenari-r918-off-white",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000445262918_1.jpg?v=1768476743",
       "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Pink Chappal-445292905 Rs.4014 (was Rs.6690, 40% off)",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Off White Chappal-445262918 Rs.4494 (was Rs.7490, 40% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
       "id": "bata-551-6680",
@@ -190,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -211,49 +211,49 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
-      "id": "edenrobe-pret-embroidered-viscose-suit-ewtked6-84",
+      "id": "edenrobe-knitted-sweater-emtswt6-012",
       "brand": "edenrobe",
       "brand_slug": "edenrobe",
-      "title": "Embroidered Viscose Suit - EWTKED6-84120-3P",
-      "category": "Women",
-      "original_price": 11990,
-      "sale_price": 8000,
-      "discount_percent": 33,
+      "title": "Cable Knit Sweater - EMTSWT6-012",
+      "category": "Winter",
+      "original_price": 10000,
+      "sale_price": 5000,
+      "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://edenrobe.com/products/pret-embroidered-viscose-suit-ewtked6-84120-3p",
-      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/84120_1_80d5fc3a-bbd7-4cdb-8cd8-63f0319bb414.webp?v=1780304838",
+      "url": "https://edenrobe.com/products/knitted-sweater-emtswt6-012",
+      "image_url": "https://cdn.shopify.com/s/files/1/0841/3796/7889/files/EMTSWT6-012-1.jpg?v=1795158376",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Embroidered Viscose Suit - EWTKED6-84120-3P Rs.8000 (was Rs.11990, 33% off)",
+      "evidence": "Live storefront JSON https://edenrobe.com/collections/sale/products.json?limit=25: Cable Knit Sweater - EMTSWT6-012 Rs.5000 (was Rs.10000, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     },
     {
-      "id": "stylo-yellow-leather-khussa-for-ladies-ec8925",
+      "id": "stylo-men-casual-chappal-mn004502",
       "brand": "Stylo",
       "brand_slug": "stylo",
-      "title": "Yellow Leather Khussa For Ladies EC8925",
+      "title": "Men Casual Crocs - MN004502",
       "category": "Footwear",
-      "original_price": 2600,
-      "sale_price": 1199,
-      "discount_percent": 54,
+      "original_price": 2400,
+      "sale_price": 999,
+      "discount_percent": 58,
       "currency": "PKR",
-      "url": "https://stylo.pk/products/yellow-leather-khussa-for-ladies-ec8925",
-      "image_url": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/EC892520_2.webp?v=1793093935",
+      "url": "https://stylo.pk/products/men-casual-chappal-mn004502",
+      "image_url": "https://cdn.shopify.com/s/files/1/0485/1459/7030/files/MN004502_1.webp?v=1793629302",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://stylo.pk/collections/sale/products.json?limit=25: Yellow Leather Khussa For Ladies EC8925 Rs.1199 (was Rs.2600, 54% off)",
+      "evidence": "Live storefront JSON https://stylo.pk/collections/sale/products.json?limit=25: Men Casual Crocs - MN004502 Rs.999 (was Rs.2400, 58% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-29T14:37:52+00:00"
+      "verified_at": "2026-12-30T13:44:10+00:00"
     }
   ]
 }
