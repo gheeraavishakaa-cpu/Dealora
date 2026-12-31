@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T13:56:17+00:00",
-  "updated_label": "31 Dec 2026, 13:56 UTC",
+  "updated_at": "2026-12-31T23:11:57+00:00",
+  "updated_label": "31 Dec 2026, 23:11 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004548",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,28 +64,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
-      "id": "limelight-r153701-fre-227",
+      "id": "limelight-r1805cr-fre-228",
       "brand": "Limelight",
       "brand_slug": "limelight",
-      "title": "Crew-Neck Sweater",
-      "category": "Winter",
-      "original_price": 6990,
-      "sale_price": 3495,
+      "title": "Belted Cardigan",
+      "category": "Bags & Accessories",
+      "original_price": 9990,
+      "sale_price": 4995,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.limelight.pk/products/r153701-fre-227",
-      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/R153701-FRE-227-Crew-NeckSweater_1.jpg?v=1797847532",
+      "url": "https://www.limelight.pk/products/r1805cr-fre-228",
+      "image_url": "https://cdn.shopify.com/s/files/1/2635/3244/files/R1805CR-FRE-228-BeltedCardigan_2.jpg?v=1798115626",
       "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Crew-Neck Sweater Rs.3495 (was Rs.6990, 50% off)",
+      "evidence": "Live storefront JSON https://www.limelight.pk/collections/sale/products.json?limit=25: Belted Cardigan Rs.4995 (was Rs.9990, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "generation-s26f7217",
@@ -106,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,28 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
-    },
-    {
-      "id": "beechtree-bt22601un004071-multi",
-      "brand": "Beechtree",
-      "brand_slug": "beechtree",
-      "title": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED)",
-      "category": "Winter",
-      "original_price": 6490,
-      "sale_price": 3894,
-      "discount_percent": 40,
-      "currency": "PKR",
-      "url": "https://beechtree.pk/products/bt22601un004071-multi",
-      "image_url": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004071_1_37b6c206-5f81-497e-add2-b420fbdb07c9.jpg?v=1794163927",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED) Rs.3894 (was Rs.6490, 40% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "nishat-linen-roenari-r25ss03684-beige",
@@ -169,7 +148,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
+    },
+    {
+      "id": "beechtree-bt22601un004071-multi",
+      "brand": "Beechtree",
+      "brand_slug": "beechtree",
+      "title": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED)",
+      "category": "Winter",
+      "original_price": 6490,
+      "sale_price": 4543,
+      "discount_percent": 30,
+      "currency": "PKR",
+      "url": "https://beechtree.pk/products/bt22601un004071-multi",
+      "image_url": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004071_1_37b6c206-5f81-497e-add2-b420fbdb07c9.jpg?v=1794163927",
+      "source": "shopify:sale",
+      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED) Rs.4543 (was Rs.6490, 30% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "bata-551-6680",
@@ -190,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "edenrobe-knitted-sweater-emtswt6-012",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T13:56:54+00:00"
+      "verified_at": "2026-12-31T23:12:31+00:00"
     }
   ]
 }
