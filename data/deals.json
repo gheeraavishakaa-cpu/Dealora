@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T13:43:33+00:00",
-  "updated_label": "30 Dec 2026, 13:43 UTC",
+  "updated_at": "2026-12-31T13:56:17+00:00",
+  "updated_label": "31 Dec 2026, 13:56 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004548",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "limelight-r153701-fre-227",
@@ -85,28 +85,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
-      "id": "generation-s26t6180",
+      "id": "generation-s26f7217",
       "brand": "Generation",
       "brand_slug": "generation",
-      "title": "Artisan Woven Saree",
-      "category": "Women",
-      "original_price": 21500,
-      "sale_price": 10750,
+      "title": "Classic Straight Fit Trousers",
+      "category": "Winter",
+      "original_price": 2498,
+      "sale_price": 1249,
       "discount_percent": 50,
       "currency": "PKR",
-      "url": "https://www.generation.com.pk/products/s26t6180",
-      "image_url": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/S26T6180_RubyRed_3.jpg?v=1785242892",
+      "url": "https://www.generation.com.pk/products/s26f7217",
+      "image_url": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/S26F7217_RoseGold_Coverr.jpg?v=1785402732",
       "source": "shopify:20-off",
-      "evidence": "Live storefront JSON https://www.generation.com.pk/collections/20-off/products.json?limit=25: Artisan Woven Saree Rs.10750 (was Rs.21500, 50% off)",
+      "evidence": "Live storefront JSON https://www.generation.com.pk/collections/20-off/products.json?limit=25: Classic Straight Fit Trousers Rs.1249 (was Rs.2498, 50% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "beechtree-bt22601un004071-multi",
@@ -148,28 +148,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
-      "id": "nishat-linen-roenari-r918-off-white",
+      "id": "nishat-linen-roenari-r25ss03684-beige",
       "brand": "Nishat Linen",
       "brand_slug": "nishat-linen",
-      "title": "Off White Chappal-445262918",
+      "title": "Beige Chappal-445242918",
       "category": "Footwear",
-      "original_price": 7490,
-      "sale_price": 4494,
+      "original_price": 6490,
+      "sale_price": 3894,
       "discount_percent": 40,
       "currency": "PKR",
-      "url": "https://nishatlinen.com/products/roenari-r918-off-white",
-      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000445262918_1.jpg?v=1768476743",
+      "url": "https://nishatlinen.com/products/roenari-r25ss03684-beige",
+      "image_url": "https://cdn.shopify.com/s/files/1/0534/2065/4791/files/000445242918_1.jpg?v=1768476902",
       "source": "shopify:accesories-sale26",
-      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Off White Chappal-445262918 Rs.4494 (was Rs.7490, 40% off)",
+      "evidence": "Live storefront JSON https://nishatlinen.com/collections/accesories-sale26/products.json?limit=25: Beige Chappal-445242918 Rs.3894 (was Rs.6490, 40% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "bata-551-6680",
@@ -190,7 +190,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "edenrobe-knitted-sweater-emtswt6-012",
@@ -232,7 +232,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -253,7 +253,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-30T13:44:10+00:00"
+      "verified_at": "2026-12-31T13:56:54+00:00"
     }
   ]
 }
