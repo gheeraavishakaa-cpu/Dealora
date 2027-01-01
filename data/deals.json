@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T05:33:12+00:00",
-  "updated_label": "01 Jan 2027, 05:33 UTC",
+  "updated_at": "2027-01-01T14:33:51+00:00",
+  "updated_label": "01 Jan 2027, 14:33 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004548",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "limelight-r1805cr-fre-228",
@@ -85,7 +85,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
+    },
+    {
+      "id": "beechtree-bt22601un004101-maroon",
+      "brand": "Beechtree",
+      "brand_slug": "beechtree",
+      "title": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-OCHRE GOLD (UNSTITCHED)",
+      "category": "Winter",
+      "original_price": 5990,
+      "sale_price": 2995,
+      "discount_percent": 50,
+      "currency": "PKR",
+      "url": "https://beechtree.pk/products/bt22601un004101-maroon",
+      "image_url": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004101_1.jpg?v=1794985427",
+      "source": "shopify:sale",
+      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-OCHRE GOLD (UNSTITCHED) Rs.2995 (was Rs.5990, 50% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -106,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "nishat-linen-roenari-r25ss03684-beige",
@@ -127,28 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
-    },
-    {
-      "id": "beechtree-bt22601un004071-multi",
-      "brand": "Beechtree",
-      "brand_slug": "beechtree",
-      "title": "3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED)",
-      "category": "Winter",
-      "original_price": 6490,
-      "sale_price": 4543,
-      "discount_percent": 30,
-      "currency": "PKR",
-      "url": "https://beechtree.pk/products/bt22601un004071-multi",
-      "image_url": "https://cdn.shopify.com/s/files/1/0488/9201/8848/files/BT22601UN004071_1_37b6c206-5f81-497e-add2-b420fbdb07c9.jpg?v=1794163927",
-      "source": "shopify:sale",
-      "evidence": "Live storefront JSON https://beechtree.pk/collections/sale/products.json?limit=25: 3 PIECE EMBROIDERED LIGHT KHADDAR SUIT-AMETHYST SWIRL (UNSTITCHED) Rs.4543 (was Rs.6490, 30% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -169,28 +169,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
-      "id": "generation-w26b1361",
+      "id": "generation-w26f2674",
       "brand": "Generation",
       "brand_slug": "generation",
-      "title": "Pattern Play Kurta",
-      "category": "Winter",
-      "original_price": 4698,
-      "sale_price": 3758,
+      "title": "Guldozi Coordinated Set",
+      "category": "Bags & Accessories",
+      "original_price": 13500,
+      "sale_price": 10800,
       "discount_percent": 20,
       "currency": "PKR",
-      "url": "https://www.generation.com.pk/products/w26b1361",
-      "image_url": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26B1361_Mehndi_Cover.jpg?v=1798716220",
+      "url": "https://www.generation.com.pk/products/w26f2674",
+      "image_url": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26F2674_Grape_Green_Cover.jpg?v=1797938630",
       "source": "shopify:20-off",
-      "evidence": "Live storefront JSON https://www.generation.com.pk/collections/20-off/products.json?limit=25: Pattern Play Kurta Rs.3758 (was Rs.4698, 20% off)",
+      "evidence": "Live storefront JSON https://www.generation.com.pk/collections/20-off/products.json?limit=25: Guldozi Coordinated Set Rs.10800 (was Rs.13500, 20% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "edenrobe-knitted-sweater-emtswt6-012",
@@ -211,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -232,28 +232,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     },
     {
-      "id": "outfitters-f0445-509",
+      "id": "outfitters-f0440-509",
       "brand": "Outfitters",
       "brand_slug": "outfitters",
-      "title": "Wide Leg Jeans With Laser Print",
+      "title": "Skater Straight Fit Jeans",
       "category": "Kids",
-      "original_price": 4990,
-      "sale_price": 2490,
-      "discount_percent": 50,
+      "original_price": 4490,
+      "sale_price": 3090,
+      "discount_percent": 31,
       "currency": "PKR",
-      "url": "https://outfitters.com.pk/products/f0445-509",
-      "image_url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0445509618_2.jpg?v=1787984324",
+      "url": "https://outfitters.com.pk/products/f0440-509",
+      "image_url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0440509619_2.jpg?v=1790328920",
       "source": "shopify:6-14-years-junior-boy-jeans-sale",
-      "evidence": "Live storefront JSON https://outfitters.com.pk/collections/6-14-years-junior-boy-jeans-sale/products.json?limit=25: Wide Leg Jeans With Laser Print Rs.2490 (was Rs.4990, 50% off)",
+      "evidence": "Live storefront JSON https://outfitters.com.pk/collections/6-14-years-junior-boy-jeans-sale/products.json?limit=25: Skater Straight Fit Jeans Rs.3090 (was Rs.4490, 31% off)",
       "in_stock": true,
       "verified": true,
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2027-01-01T05:33:50+00:00"
+      "verified_at": "2027-01-01T14:34:31+00:00"
     }
   ]
 }
