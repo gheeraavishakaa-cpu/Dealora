@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T23:11:57+00:00",
-  "updated_label": "31 Dec 2026, 23:11 UTC",
+  "updated_at": "2027-01-01T05:33:12+00:00",
+  "updated_label": "01 Jan 2027, 05:33 UTC",
   "total_deals": 12,
   "deals": [
     {
@@ -22,7 +22,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004548",
@@ -43,7 +43,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "outfitters-f0449-509",
@@ -64,7 +64,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "limelight-r1805cr-fre-228",
@@ -85,28 +85,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
-    },
-    {
-      "id": "generation-s26f7217",
-      "brand": "Generation",
-      "brand_slug": "generation",
-      "title": "Classic Straight Fit Trousers",
-      "category": "Winter",
-      "original_price": 2498,
-      "sale_price": 1249,
-      "discount_percent": 50,
-      "currency": "PKR",
-      "url": "https://www.generation.com.pk/products/s26f7217",
-      "image_url": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/S26F7217_RoseGold_Coverr.jpg?v=1785402732",
-      "source": "shopify:20-off",
-      "evidence": "Live storefront JSON https://www.generation.com.pk/collections/20-off/products.json?limit=25: Classic Straight Fit Trousers Rs.1249 (was Rs.2498, 50% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "bonanza-satrangi-wp3ppbw25b11d24",
@@ -127,7 +106,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "nishat-linen-roenari-r25ss03684-beige",
@@ -148,7 +127,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "beechtree-bt22601un004071-multi",
@@ -169,28 +148,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
-    },
-    {
-      "id": "bata-551-6680",
-      "brand": "Bata",
-      "brand_slug": "bata",
-      "title": "Power - Women",
-      "category": "Footwear",
-      "original_price": 3999,
-      "sale_price": 2799,
-      "discount_percent": 30,
-      "currency": "PKR",
-      "url": "https://www.bata.com.pk/products/551-6680",
-      "image_url": "https://cdn.shopify.com/s/files/1/0143/1552/0054/files/551-6680-_2.webp?v=1795435059",
-      "source": "shopify:flash-sale",
-      "evidence": "Live storefront JSON https://www.bata.com.pk/collections/flash-sale/products.json?limit=25: Power - Women Rs.2799 (was Rs.3999, 30% off)",
-      "in_stock": true,
-      "verified": true,
-      "verification_confidence": 0.85,
-      "verification_reason": "Verified via live official storefront price and URL checks.",
-      "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "servis-m-ac-0100450-black-grey",
@@ -211,7 +169,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
+    },
+    {
+      "id": "generation-w26b1361",
+      "brand": "Generation",
+      "brand_slug": "generation",
+      "title": "Pattern Play Kurta",
+      "category": "Winter",
+      "original_price": 4698,
+      "sale_price": 3758,
+      "discount_percent": 20,
+      "currency": "PKR",
+      "url": "https://www.generation.com.pk/products/w26b1361",
+      "image_url": "https://cdn.shopify.com/s/files/1/0650/8249/1105/files/W26B1361_Mehndi_Cover.jpg?v=1798716220",
+      "source": "shopify:20-off",
+      "evidence": "Live storefront JSON https://www.generation.com.pk/collections/20-off/products.json?limit=25: Pattern Play Kurta Rs.3758 (was Rs.4698, 20% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "edenrobe-knitted-sweater-emtswt6-012",
@@ -232,7 +211,7 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
     },
     {
       "id": "stylo-men-casual-chappal-mn004502",
@@ -253,7 +232,28 @@
       "verification_confidence": 0.85,
       "verification_reason": "Verified via live official storefront price and URL checks.",
       "verified_by": "deterministic",
-      "verified_at": "2026-12-31T23:12:31+00:00"
+      "verified_at": "2027-01-01T05:33:50+00:00"
+    },
+    {
+      "id": "outfitters-f0445-509",
+      "brand": "Outfitters",
+      "brand_slug": "outfitters",
+      "title": "Wide Leg Jeans With Laser Print",
+      "category": "Kids",
+      "original_price": 4990,
+      "sale_price": 2490,
+      "discount_percent": 50,
+      "currency": "PKR",
+      "url": "https://outfitters.com.pk/products/f0445-509",
+      "image_url": "https://cdn.shopify.com/s/files/1/2290/7887/files/F0445509618_2.jpg?v=1787984324",
+      "source": "shopify:6-14-years-junior-boy-jeans-sale",
+      "evidence": "Live storefront JSON https://outfitters.com.pk/collections/6-14-years-junior-boy-jeans-sale/products.json?limit=25: Wide Leg Jeans With Laser Print Rs.2490 (was Rs.4990, 50% off)",
+      "in_stock": true,
+      "verified": true,
+      "verification_confidence": 0.85,
+      "verification_reason": "Verified via live official storefront price and URL checks.",
+      "verified_by": "deterministic",
+      "verified_at": "2027-01-01T05:33:50+00:00"
     }
   ]
 }
